@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FD3BD13F2BD2979C00B20F69 /* M128A$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD13E2BD2979C00B20F69 /* M128A$ */; };
+		FD3BD1452BD2982200B20F69 /* DUMPED$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD1442BD2982200B20F69 /* DUMPED$ */; };
+		FD599D692E7D958600F1F572 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D682E7D958100F1F572 /* RootView.swift */; };
+		FD599D6C2E7D97AC00F1F572 /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D6B2E7D97AC00F1F572 /* Storage.swift */; };
+		FD599D6E2E7D9C4400F1F572 /* TabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D6D2E7D9C3B00F1F572 /* TabsView.swift */; };
+		FD599D722E7D9EC000F1F572 /* CreateOrDosRomDiskTabViewItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D712E7D9EBF00F1F572 /* CreateOrDosRomDiskTabViewItem.swift */; };
+		FD599D742E7DA06000F1F572 /* CreateOrDosRomDiskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D732E7DA05400F1F572 /* CreateOrDosRomDiskViewController.swift */; };
+		FD599D762E7DE10800F1F572 /* CreateOrDosRomDiskTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D752E7DE0FD00F1F572 /* CreateOrDosRomDiskTableView.swift */; };
+		FD599D782E7E06C300F1F572 /* CreateOrDosRomDiskTableStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D772E7E06BA00F1F572 /* CreateOrDosRomDiskTableStatusView.swift */; };
+		FD599D7B2E7EC66800F1F572 /* AppData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D7A2E7EC66100F1F572 /* AppData.swift */; };
+		FD599D7D2E7EDC8A00F1F572 /* CreateOrDosRomDiskTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D7C2E7EDC8800F1F572 /* CreateOrDosRomDiskTableViewCell.swift */; };
+		FD599D7F2E7EE15200F1F572 /* RomChipType.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D7E2E7EE14800F1F572 /* RomChipType.swift */; };
+		FD599D822E7F436800F1F572 /* ordos416 in Resources */ = {isa = PBXBuildFile; fileRef = FD599D812E7F436800F1F572 /* ordos416 */; };
+		FD599D832E7F436800F1F572 /* ORDOS403 in Resources */ = {isa = PBXBuildFile; fileRef = FD599D802E7F436800F1F572 /* ORDOS403 */; };
+		FD599D852E7F43C400F1F572 /* OrDosData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D842E7F43B600F1F572 /* OrDosData.swift */; };
+		FDFBC3F02B61687400F1B53B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDFBC3EF2B61687400F1B53B /* AppDelegate.swift */; };
+		FDFBC3F22B61687500F1B53B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC3F12B61687500F1B53B /* Assets.xcassets */; };
+		FDFBC3F52B61687500F1B53B /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC3F32B61687500F1B53B /* MainMenu.xib */; };
+		FDFBC4002B6168B100F1B53B /* romdisk4.BIN in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC3FF2B6168B100F1B53B /* romdisk4.BIN */; };
+		FDFBC4022B6168C300F1B53B /* RamDisk.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDFBC4012B6168C300F1B53B /* RamDisk.swift */; };
+		FDFBC4142B617AC700F1B53B /* DOS$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4032B617AC600F1B53B /* DOS$ */; };
+		FDFBC4152B617AC700F1B53B /* BASIC$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4042B617AC600F1B53B /* BASIC$ */; };
+		FDFBC4162B617AC700F1B53B /* ALT33$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4052B617AC600F1B53B /* ALT33$ */; };
+		FDFBC4172B617AC700F1B53B /* D$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4062B617AC700F1B53B /* D$ */; };
+		FDFBC4182B617AC700F1B53B /* SPECTR$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4072B617AC700F1B53B /* SPECTR$ */; };
+		FDFBC4192B617AC700F1B53B /* PCVIEW$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4082B617AC700F1B53B /* PCVIEW$ */; };
+		FDFBC41B2B617AC700F1B53B /* M256_2$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC40A2B617AC700F1B53B /* M256_2$ */; };
+		FDFBC41C2B617AC700F1B53B /* OTL$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC40B2B617AC700F1B53B /* OTL$ */; };
+		FDFBC41D2B617AC700F1B53B /* PENX4$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC40C2B617AC700F1B53B /* PENX4$ */; };
+		FDFBC41E2B617AC700F1B53B /* VC$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC40D2B617AC700F1B53B /* VC$ */; };
+		FDFBC41F2B617AC700F1B53B /* EDIT$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC40E2B617AC700F1B53B /* EDIT$ */; };
+		FDFBC4202B617AC700F1B53B /* CHR$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC40F2B617AC700F1B53B /* CHR$ */; };
+		FDFBC4212B617AC700F1B53B /* BOOT$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4102B617AC700F1B53B /* BOOT$ */; };
+		FDFBC4222B617AC700F1B53B /* AS425$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4112B617AC700F1B53B /* AS425$ */; };
+		FDFBC4232B617AC700F1B53B /* DIS$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4122B617AC700F1B53B /* DIS$ */; };
+		FDFBC4242B617AC700F1B53B /* CH4$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4132B617AC700F1B53B /* CH4$ */; };
+		FDFBC42B2B61801B00F1B53B /* ARCNOID$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC42A2B61801B00F1B53B /* ARCNOID$ */; };
+		FDFBC42F2B61812B00F1B53B /* SOKO$ in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC42E2B61812B00F1B53B /* SOKO$ */; };
+		FDFBC4532B62E48600F1B53B /* romdisk2.BIN in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4512B62E48600F1B53B /* romdisk2.BIN */; };
+		FDFBC4542B62E48600F1B53B /* romdisk1.BIN in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC4522B62E48600F1B53B /* romdisk1.BIN */; };
+		FDFBC45E2B63071400F1B53B /* ordos24 in Resources */ = {isa = PBXBuildFile; fileRef = FDFBC45D2B63071400F1B53B /* ordos24 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FD3BD13E2BD2979C00B20F69 /* M128A$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = M128A$; sourceTree = "<group>"; };
+		FD3BD1442BD2982200B20F69 /* DUMPED$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = DUMPED$; sourceTree = "<group>"; };
+		FD599D682E7D958100F1F572 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FD599D6B2E7D97AC00F1F572 /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
+		FD599D6D2E7D9C3B00F1F572 /* TabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsView.swift; sourceTree = "<group>"; };
+		FD599D712E7D9EBF00F1F572 /* CreateOrDosRomDiskTabViewItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateOrDosRomDiskTabViewItem.swift; sourceTree = "<group>"; };
+		FD599D732E7DA05400F1F572 /* CreateOrDosRomDiskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateOrDosRomDiskViewController.swift; sourceTree = "<group>"; };
+		FD599D752E7DE0FD00F1F572 /* CreateOrDosRomDiskTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateOrDosRomDiskTableView.swift; sourceTree = "<group>"; };
+		FD599D772E7E06BA00F1F572 /* CreateOrDosRomDiskTableStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateOrDosRomDiskTableStatusView.swift; sourceTree = "<group>"; };
+		FD599D7A2E7EC66100F1F572 /* AppData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppData.swift; sourceTree = "<group>"; };
+		FD599D7C2E7EDC8800F1F572 /* CreateOrDosRomDiskTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateOrDosRomDiskTableViewCell.swift; sourceTree = "<group>"; };
+		FD599D7E2E7EE14800F1F572 /* RomChipType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RomChipType.swift; sourceTree = "<group>"; };
+		FD599D802E7F436800F1F572 /* ORDOS403 */ = {isa = PBXFileReference; lastKnownFileType = file; path = ORDOS403; sourceTree = "<group>"; };
+		FD599D812E7F436800F1F572 /* ordos416 */ = {isa = PBXFileReference; lastKnownFileType = file; path = ordos416; sourceTree = "<group>"; };
+		FD599D842E7F43B600F1F572 /* OrDosData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrDosData.swift; sourceTree = "<group>"; };
+		FDFBC3EC2B61687400F1B53B /* Orion RomDisk Creator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Orion RomDisk Creator.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FDFBC3EF2B61687400F1B53B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FDFBC3F12B61687500F1B53B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FDFBC3F42B61687500F1B53B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = Base; path = Base.lproj/MainMenu.xib; sourceTree = "<group>"; };
+		FDFBC3F62B61687500F1B53B /* CreateRamDisk.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CreateRamDisk.entitlements; sourceTree = "<group>"; };
+		FDFBC3FF2B6168B100F1B53B /* romdisk4.BIN */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = romdisk4.BIN; sourceTree = "<group>"; };
+		FDFBC4012B6168C300F1B53B /* RamDisk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RamDisk.swift; sourceTree = "<group>"; };
+		FDFBC4032B617AC600F1B53B /* DOS$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = DOS$; sourceTree = "<group>"; };
+		FDFBC4042B617AC600F1B53B /* BASIC$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = BASIC$; sourceTree = "<group>"; };
+		FDFBC4052B617AC600F1B53B /* ALT33$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = ALT33$; sourceTree = "<group>"; };
+		FDFBC4062B617AC700F1B53B /* D$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = D$; sourceTree = "<group>"; };
+		FDFBC4072B617AC700F1B53B /* SPECTR$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = SPECTR$; sourceTree = "<group>"; };
+		FDFBC4082B617AC700F1B53B /* PCVIEW$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = PCVIEW$; sourceTree = "<group>"; };
+		FDFBC40A2B617AC700F1B53B /* M256_2$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = M256_2$; sourceTree = "<group>"; };
+		FDFBC40B2B617AC700F1B53B /* OTL$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = OTL$; sourceTree = "<group>"; };
+		FDFBC40C2B617AC700F1B53B /* PENX4$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = PENX4$; sourceTree = "<group>"; };
+		FDFBC40D2B617AC700F1B53B /* VC$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = VC$; sourceTree = "<group>"; };
+		FDFBC40E2B617AC700F1B53B /* EDIT$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = EDIT$; sourceTree = "<group>"; };
+		FDFBC40F2B617AC700F1B53B /* CHR$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = CHR$; sourceTree = "<group>"; };
+		FDFBC4102B617AC700F1B53B /* BOOT$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = BOOT$; sourceTree = "<group>"; };
+		FDFBC4112B617AC700F1B53B /* AS425$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = AS425$; sourceTree = "<group>"; };
+		FDFBC4122B617AC700F1B53B /* DIS$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = DIS$; sourceTree = "<group>"; };
+		FDFBC4132B617AC700F1B53B /* CH4$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = CH4$; sourceTree = "<group>"; };
+		FDFBC42A2B61801B00F1B53B /* ARCNOID$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = ARCNOID$; sourceTree = "<group>"; };
+		FDFBC42E2B61812B00F1B53B /* SOKO$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = SOKO$; sourceTree = "<group>"; };
+		FDFBC4512B62E48600F1B53B /* romdisk2.BIN */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = romdisk2.BIN; sourceTree = "<group>"; };
+		FDFBC4522B62E48600F1B53B /* romdisk1.BIN */ = {isa = PBXFileReference; lastKnownFileType = archive.macbinary; path = romdisk1.BIN; sourceTree = "<group>"; };
+		FDFBC45D2B63071400F1B53B /* ordos24 */ = {isa = PBXFileReference; lastKnownFileType = file; path = ordos24; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FDFBC3E92B61687400F1B53B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FD599D6A2E7D97A100F1F572 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D6B2E7D97AC00F1F572 /* Storage.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		FD599D6F2E7D9E7100F1F572 /* TabViewItems */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D702E7D9E9300F1F572 /* CreateOrDosRomDiskTabViewItem */,
+			);
+			path = TabViewItems;
+			sourceTree = "<group>";
+		};
+		FD599D702E7D9E9300F1F572 /* CreateOrDosRomDiskTabViewItem */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D7C2E7EDC8800F1F572 /* CreateOrDosRomDiskTableViewCell.swift */,
+				FD599D772E7E06BA00F1F572 /* CreateOrDosRomDiskTableStatusView.swift */,
+				FD599D712E7D9EBF00F1F572 /* CreateOrDosRomDiskTabViewItem.swift */,
+				FD599D752E7DE0FD00F1F572 /* CreateOrDosRomDiskTableView.swift */,
+				FD599D732E7DA05400F1F572 /* CreateOrDosRomDiskViewController.swift */,
+			);
+			path = CreateOrDosRomDiskTabViewItem;
+			sourceTree = "<group>";
+		};
+		FD599D792E7EC65700F1F572 /* ModelData */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D842E7F43B600F1F572 /* OrDosData.swift */,
+				FD599D7E2E7EE14800F1F572 /* RomChipType.swift */,
+				FD599D7A2E7EC66100F1F572 /* AppData.swift */,
+			);
+			path = ModelData;
+			sourceTree = "<group>";
+		};
+		FDD14D5F2B66D2CD0045F298 /* OrDos */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D802E7F436800F1F572 /* ORDOS403 */,
+				FD599D812E7F436800F1F572 /* ordos416 */,
+				FDFBC45D2B63071400F1B53B /* ordos24 */,
+			);
+			path = OrDos;
+			sourceTree = "<group>";
+		};
+		FDD14D602B66D2DE0045F298 /* Soft */ = {
+			isa = PBXGroup;
+			children = (
+				FD3BD1442BD2982200B20F69 /* DUMPED$ */,
+				FD3BD13E2BD2979C00B20F69 /* M128A$ */,
+				FDFBC4052B617AC600F1B53B /* ALT33$ */,
+				FDFBC4112B617AC700F1B53B /* AS425$ */,
+				FDFBC4042B617AC600F1B53B /* BASIC$ */,
+				FDFBC4102B617AC700F1B53B /* BOOT$ */,
+				FDFBC4132B617AC700F1B53B /* CH4$ */,
+				FDFBC40F2B617AC700F1B53B /* CHR$ */,
+				FDFBC4062B617AC700F1B53B /* D$ */,
+				FDFBC4122B617AC700F1B53B /* DIS$ */,
+				FDFBC4032B617AC600F1B53B /* DOS$ */,
+				FDFBC40E2B617AC700F1B53B /* EDIT$ */,
+				FDFBC40A2B617AC700F1B53B /* M256_2$ */,
+				FDFBC40B2B617AC700F1B53B /* OTL$ */,
+				FDFBC4082B617AC700F1B53B /* PCVIEW$ */,
+				FDFBC40C2B617AC700F1B53B /* PENX4$ */,
+				FDFBC4072B617AC700F1B53B /* SPECTR$ */,
+				FDFBC40D2B617AC700F1B53B /* VC$ */,
+			);
+			path = Soft;
+			sourceTree = "<group>";
+		};
+		FDFBC3E32B61687400F1B53B = {
+			isa = PBXGroup;
+			children = (
+				FDFBC3EE2B61687400F1B53B /* CreateRamDisk */,
+				FDFBC3ED2B61687400F1B53B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FDFBC3ED2B61687400F1B53B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FDFBC3EC2B61687400F1B53B /* Orion RomDisk Creator.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FDFBC3EE2B61687400F1B53B /* CreateRamDisk */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D792E7EC65700F1F572 /* ModelData */,
+				FD599D6A2E7D97A100F1F572 /* Storage */,
+				FDFBC4292B61800C00F1B53B /* Files */,
+				FDFBC3FE2B61688D00F1B53B /* Source */,
+				FDFBC3FD2B61688300F1B53B /* RamDisk */,
+				FDFBC3FC2B61687C00F1B53B /* Views */,
+				FDFBC3EF2B61687400F1B53B /* AppDelegate.swift */,
+				FDFBC3F12B61687500F1B53B /* Assets.xcassets */,
+				FDFBC3F32B61687500F1B53B /* MainMenu.xib */,
+				FDFBC3F62B61687500F1B53B /* CreateRamDisk.entitlements */,
+			);
+			path = CreateRamDisk;
+			sourceTree = "<group>";
+		};
+		FDFBC3FC2B61687C00F1B53B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FD599D6F2E7D9E7100F1F572 /* TabViewItems */,
+				FD599D6D2E7D9C3B00F1F572 /* TabsView.swift */,
+				FD599D682E7D958100F1F572 /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FDFBC3FD2B61688300F1B53B /* RamDisk */ = {
+			isa = PBXGroup;
+			children = (
+				FDFBC4012B6168C300F1B53B /* RamDisk.swift */,
+			);
+			path = RamDisk;
+			sourceTree = "<group>";
+		};
+		FDFBC3FE2B61688D00F1B53B /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				FDD14D602B66D2DE0045F298 /* Soft */,
+				FDD14D5F2B66D2CD0045F298 /* OrDos */,
+				FDFBC4502B62E47100F1B53B /* Disks */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		FDFBC4292B61800C00F1B53B /* Files */ = {
+			isa = PBXGroup;
+			children = (
+				FDFBC42E2B61812B00F1B53B /* SOKO$ */,
+				FDFBC42A2B61801B00F1B53B /* ARCNOID$ */,
+			);
+			path = Files;
+			sourceTree = "<group>";
+		};
+		FDFBC4502B62E47100F1B53B /* Disks */ = {
+			isa = PBXGroup;
+			children = (
+				FDFBC4522B62E48600F1B53B /* romdisk1.BIN */,
+				FDFBC4512B62E48600F1B53B /* romdisk2.BIN */,
+				FDFBC3FF2B6168B100F1B53B /* romdisk4.BIN */,
+			);
+			path = Disks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FDFBC3EB2B61687400F1B53B /* CreateRamDisk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDFBC3F92B61687500F1B53B /* Build configuration list for PBXNativeTarget "CreateRamDisk" */;
+			buildPhases = (
+				FDFBC3E82B61687400F1B53B /* Sources */,
+				FDFBC3E92B61687400F1B53B /* Frameworks */,
+				FDFBC3EA2B61687400F1B53B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CreateRamDisk;
+			productName = "MacOS-CreateRamDisk-1";
+			productReference = FDFBC3EC2B61687400F1B53B /* Orion RomDisk Creator.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FDFBC3E42B61687400F1B53B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1510;
+				LastUpgradeCheck = 1510;
+				TargetAttributes = {
+					FDFBC3EB2B61687400F1B53B = {
+						CreatedOnToolsVersion = 15.1;
+					};
+				};
+			};
+			buildConfigurationList = FDFBC3E72B61687400F1B53B /* Build configuration list for PBXProject "CreateRamDisk" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FDFBC3E32B61687400F1B53B;
+			productRefGroup = FDFBC3ED2B61687400F1B53B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FDFBC3EB2B61687400F1B53B /* CreateRamDisk */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FDFBC3EA2B61687400F1B53B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FDFBC41D2B617AC700F1B53B /* PENX4$ in Resources */,
+				FDFBC4152B617AC700F1B53B /* BASIC$ in Resources */,
+				FDFBC4162B617AC700F1B53B /* ALT33$ in Resources */,
+				FDFBC4242B617AC700F1B53B /* CH4$ in Resources */,
+				FDFBC4172B617AC700F1B53B /* D$ in Resources */,
+				FD599D822E7F436800F1F572 /* ordos416 in Resources */,
+				FD599D832E7F436800F1F572 /* ORDOS403 in Resources */,
+				FDFBC4002B6168B100F1B53B /* romdisk4.BIN in Resources */,
+				FDFBC4212B617AC700F1B53B /* BOOT$ in Resources */,
+				FDFBC4202B617AC700F1B53B /* CHR$ in Resources */,
+				FDFBC4222B617AC700F1B53B /* AS425$ in Resources */,
+				FDFBC4182B617AC700F1B53B /* SPECTR$ in Resources */,
+				FDFBC4232B617AC700F1B53B /* DIS$ in Resources */,
+				FDFBC4532B62E48600F1B53B /* romdisk2.BIN in Resources */,
+				FD3BD13F2BD2979C00B20F69 /* M128A$ in Resources */,
+				FDFBC45E2B63071400F1B53B /* ordos24 in Resources */,
+				FD3BD1452BD2982200B20F69 /* DUMPED$ in Resources */,
+				FDFBC4542B62E48600F1B53B /* romdisk1.BIN in Resources */,
+				FDFBC41B2B617AC700F1B53B /* M256_2$ in Resources */,
+				FDFBC3F22B61687500F1B53B /* Assets.xcassets in Resources */,
+				FDFBC42B2B61801B00F1B53B /* ARCNOID$ in Resources */,
+				FDFBC4192B617AC700F1B53B /* PCVIEW$ in Resources */,
+				FDFBC41E2B617AC700F1B53B /* VC$ in Resources */,
+				FDFBC4142B617AC700F1B53B /* DOS$ in Resources */,
+				FDFBC42F2B61812B00F1B53B /* SOKO$ in Resources */,
+				FDFBC41F2B617AC700F1B53B /* EDIT$ in Resources */,
+				FDFBC3F52B61687500F1B53B /* MainMenu.xib in Resources */,
+				FDFBC41C2B617AC700F1B53B /* OTL$ in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FDFBC3E82B61687400F1B53B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD599D852E7F43C400F1F572 /* OrDosData.swift in Sources */,
+				FD599D742E7DA06000F1F572 /* CreateOrDosRomDiskViewController.swift in Sources */,
+				FD599D782E7E06C300F1F572 /* CreateOrDosRomDiskTableStatusView.swift in Sources */,
+				FD599D7F2E7EE15200F1F572 /* RomChipType.swift in Sources */,
+				FD599D762E7DE10800F1F572 /* CreateOrDosRomDiskTableView.swift in Sources */,
+				FDFBC3F02B61687400F1B53B /* AppDelegate.swift in Sources */,
+				FD599D722E7D9EC000F1F572 /* CreateOrDosRomDiskTabViewItem.swift in Sources */,
+				FD599D6C2E7D97AC00F1F572 /* Storage.swift in Sources */,
+				FDFBC4022B6168C300F1B53B /* RamDisk.swift in Sources */,
+				FD599D692E7D958600F1F572 /* RootView.swift in Sources */,
+				FD599D7D2E7EDC8A00F1F572 /* CreateOrDosRomDiskTableViewCell.swift in Sources */,
+				FD599D6E2E7D9C4400F1F572 /* TabsView.swift in Sources */,
+				FD599D7B2E7EC66800F1F572 /* AppData.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FDFBC3F32B61687500F1B53B /* MainMenu.xib */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FDFBC3F42B61687500F1B53B /* Base */,
+			);
+			name = MainMenu.xib;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FDFBC3F72B61687500F1B53B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FDFBC3F82B61687500F1B53B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		FDFBC3FA2B61687500F1B53B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CreateRamDisk/CreateRamDisk.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainNibFile = MainMenu;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dsf.MacOS-CreateRamDisk-1";
+				PRODUCT_NAME = "Orion RomDisk Creator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FDFBC3FB2B61687500F1B53B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CreateRamDisk/CreateRamDisk.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainNibFile = MainMenu;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "dsf.MacOS-CreateRamDisk-1";
+				PRODUCT_NAME = "Orion RomDisk Creator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FDFBC3E72B61687400F1B53B /* Build configuration list for PBXProject "CreateRamDisk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDFBC3F72B61687500F1B53B /* Debug */,
+				FDFBC3F82B61687500F1B53B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FDFBC3F92B61687500F1B53B /* Build configuration list for PBXNativeTarget "CreateRamDisk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FDFBC3FA2B61687500F1B53B /* Debug */,
+				FDFBC3FB2B61687500F1B53B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FDFBC3E42B61687400F1B53B /* Project object */;
+}
