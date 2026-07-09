@@ -24,12 +24,7 @@ class TabsView: NSTabView {
         let createOrDosRomDiskTabViewItem = CreateOrDosRomDiskTabViewItem()
         addTabViewItem(createOrDosRomDiskTabViewItem)
         
-        let firstViewController = NSViewController()
-        firstViewController.view.wantsLayer = true
-        //firstViewController.view.layer?.backgroundColor = NSColor.red.cgColor
-        let firstTabViewItem = NSTabViewItem(viewController: firstViewController)
-        firstTabViewItem.label = "Разобрать ROM диск"
-        
-        addTabViewItem(firstTabViewItem)
+        let readOrDosRomDiskTabViewItem = ReadOrDosRomDiskTabViewItem()
+        addTabViewItem(readOrDosRomDiskTabViewItem)
     }
 }

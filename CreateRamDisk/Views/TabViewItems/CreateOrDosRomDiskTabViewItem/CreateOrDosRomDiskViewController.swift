@@ -11,6 +11,10 @@ class CreateOrDosRomDiskViewController: NSViewController{
     private var createOrDosRomDiskView = CreateOrDosRomDiskView(frame: .zero)
     
     override func viewDidLoad() {
+        //self.view = createOrDosRomDiskView
+    }
+    
+    override func loadView() {
         self.view = createOrDosRomDiskView
     }
 }

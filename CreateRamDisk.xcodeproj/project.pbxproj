@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		FD3BD13F2BD2979C00B20F69 /* M128A$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD13E2BD2979C00B20F69 /* M128A$ */; };
 		FD3BD1452BD2982200B20F69 /* DUMPED$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD1442BD2982200B20F69 /* DUMPED$ */; };
+		FD41A9F02FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */; };
+		FD41A9F22FFF832E00782D8E /* ReadOrDosRomDiskTabViewItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD41A9F12FFF832E00782D8E /* ReadOrDosRomDiskTabViewItem.swift */; };
 		FD599D692E7D958600F1F572 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D682E7D958100F1F572 /* RootView.swift */; };
 		FD599D6C2E7D97AC00F1F572 /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D6B2E7D97AC00F1F572 /* Storage.swift */; };
 		FD599D6E2E7D9C4400F1F572 /* TabsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD599D6D2E7D9C3B00F1F572 /* TabsView.swift */; };
@@ -53,6 +55,8 @@
 /* Begin PBXFileReference section */
 		FD3BD13E2BD2979C00B20F69 /* M128A$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = M128A$; sourceTree = "<group>"; };
 		FD3BD1442BD2982200B20F69 /* DUMPED$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = DUMPED$; sourceTree = "<group>"; };
+		FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadOrDosRomDiskViewController.swift; sourceTree = "<group>"; };
+		FD41A9F12FFF832E00782D8E /* ReadOrDosRomDiskTabViewItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadOrDosRomDiskTabViewItem.swift; sourceTree = "<group>"; };
 		FD599D682E7D958100F1F572 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		FD599D6B2E7D97AC00F1F572 /* Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
 		FD599D6D2E7D9C3B00F1F572 /* TabsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsView.swift; sourceTree = "<group>"; };
@@ -107,6 +111,15 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		FD41A9EE2FFF826C00782D8E /* ReadOrDosRomDiskTabViewItem */ = {
+			isa = PBXGroup;
+			children = (
+				FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */,
+				FD41A9F12FFF832E00782D8E /* ReadOrDosRomDiskTabViewItem.swift */,
+			);
+			path = ReadOrDosRomDiskTabViewItem;
+			sourceTree = "<group>";
+		};
 		FD599D6A2E7D97A100F1F572 /* Storage */ = {
 			isa = PBXGroup;
 			children = (
@@ -118,6 +131,7 @@
 		FD599D6F2E7D9E7100F1F572 /* TabViewItems */ = {
 			isa = PBXGroup;
 			children = (
+				FD41A9EE2FFF826C00782D8E /* ReadOrDosRomDiskTabViewItem */,
 				FD599D702E7D9E9300F1F572 /* CreateOrDosRomDiskTabViewItem */,
 			);
 			path = TabViewItems;
@@ -362,9 +376,11 @@
 				FD599D7F2E7EE15200F1F572 /* RomChipType.swift in Sources */,
 				FD599D762E7DE10800F1F572 /* CreateOrDosRomDiskTableView.swift in Sources */,
 				FDFBC3F02B61687400F1B53B /* AppDelegate.swift in Sources */,
+				FD41A9F02FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift in Sources */,
 				FD599D722E7D9EC000F1F572 /* CreateOrDosRomDiskTabViewItem.swift in Sources */,
 				FD599D6C2E7D97AC00F1F572 /* Storage.swift in Sources */,
 				FDFBC4022B6168C300F1B53B /* RamDisk.swift in Sources */,
+				FD41A9F22FFF832E00782D8E /* ReadOrDosRomDiskTabViewItem.swift in Sources */,
 				FD599D692E7D958600F1F572 /* RootView.swift in Sources */,
 				FD599D7D2E7EDC8A00F1F572 /* CreateOrDosRomDiskTableViewCell.swift in Sources */,
 				FD599D6E2E7D9C4400F1F572 /* TabsView.swift in Sources */,
@@ -521,6 +537,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "dsf.MacOS-CreateRamDisk-1";
 				PRODUCT_NAME = "Orion RomDisk Creator";
@@ -546,6 +563,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "dsf.MacOS-CreateRamDisk-1";
 				PRODUCT_NAME = "Orion RomDisk Creator";
