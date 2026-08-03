@@ -17,6 +17,7 @@ extension OrDosData {
         list.append(OrDosData(osName: "OrDos 2.4", fileName: "ordos24"))
         list.append(OrDosData(osName: "OrDos 4.03", fileName: "ORDOS403"))
         list.append(OrDosData(osName: "OrDos 4.16", fileName: "ordos416"))
+        list.append(OrDosData(osName: "DsDos V3.96", fileName: "DSDOS_V3.96"))
         
         return list
     }

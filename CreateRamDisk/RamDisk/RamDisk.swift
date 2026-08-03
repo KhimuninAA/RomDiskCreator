@@ -30,7 +30,7 @@ class RamDisk {
         }
         //Finish
         for _ in 0...15 {
-            data.append(0)
+            data.append(0xFF)
         }
         //Out
         if let downloadsDirectory = FileManager.default.urls(for: .downloadsDirectory, in: .userDomainMask).first {

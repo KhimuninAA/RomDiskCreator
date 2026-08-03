@@ -37,7 +37,7 @@ class CreateOrDosRomDiskTableStatusView: NSView {
         
         addButton = NSButton(frame: .zero)
         addButton.imageScaling = .scaleProportionallyUpOrDown
-        addButton.image = NSImage(named: "addBtn")
+        addButton.image = NSImage(named: "AddBtnImage")
         addButton.imagePosition = .imageOnly
         addButton.isBordered = false
         addButton.bezelStyle = .shadowlessSquare
@@ -47,7 +47,7 @@ class CreateOrDosRomDiskTableStatusView: NSView {
         
         deleteButton = NSButton(frame: .zero)
         deleteButton.imageScaling = .scaleProportionallyUpOrDown
-        deleteButton.image = NSImage(named: "deleteBtn")
+        deleteButton.image = NSImage(named: "DeleteBtnImage")
         deleteButton.imagePosition = .imageOnly
         deleteButton.isBordered = false
         deleteButton.bezelStyle = .shadowlessSquare
