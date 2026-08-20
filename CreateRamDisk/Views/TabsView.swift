@@ -26,5 +26,11 @@ class TabsView: NSTabView {
         
         let readOrDosRomDiskTabViewItem = ReadOrDosRomDiskTabViewItem()
         addTabViewItem(readOrDosRomDiskTabViewItem)
+        
+        let readDsDosRomDiskTabViewItem = ReadDsDosRomDiskTabViewItem()
+        addTabViewItem(readDsDosRomDiskTabViewItem)
+        readDsDosRomDiskTabViewItem.onAddData = { (data) in
+            createOrDosRomDiskTabViewItem.add(data: data)
+        }
     }
 }

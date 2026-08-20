@@ -17,6 +17,10 @@ class CreateOrDosRomDiskViewController: NSViewController{
     override func loadView() {
         self.view = createOrDosRomDiskView
     }
+    
+    func add(data: Data) {
+        createOrDosRomDiskView.add(data: data)
+    }
 }
 
 class CreateOrDosRomDiskView: NSView {
@@ -189,6 +193,13 @@ class CreateOrDosRomDiskView: NSView {
         }
         
         statusView.deleteButton.isEnabled = deleteButtonIsEnabled
+    }
+    
+    func add(data: Data) {
+//        if self.apps.isExist(item: data) == false {
+//            self.apps.append(data)
+//        }
+//        self.tableView.reloadData()
     }
 }
 

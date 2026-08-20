@@ -18,6 +18,10 @@ class CreateOrDosRomDiskTabViewItem: NSTabViewItem {
     
     func initView() {
         self.viewController = createOrDosRomDiskViewController
-        label = "Создать OrDos ROM диск"
+        label = "Создать ROM диск"
+    }
+    
+    func add(data: Data) {
+        createOrDosRomDiskViewController.add(data: data)
     }
 }

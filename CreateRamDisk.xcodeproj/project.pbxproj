@@ -7,6 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		FD241D563036E5CA0065D9D6 /* ReadDsDosRomDiskTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D533036E5CA0065D9D6 /* ReadDsDosRomDiskTableView.swift */; };
+		FD241D573036E5CA0065D9D6 /* ReadDsDosRomDiskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D543036E5CA0065D9D6 /* ReadDsDosRomDiskView.swift */; };
+		FD241D583036E5CA0065D9D6 /* ReadDsDosRomDiskScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D523036E5CA0065D9D6 /* ReadDsDosRomDiskScrollView.swift */; };
+		FD241D593036E5CA0065D9D6 /* ReadDsDosRomDiskTabViewItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D513036E5CA0065D9D6 /* ReadDsDosRomDiskTabViewItem.swift */; };
+		FD241D5A3036E5CA0065D9D6 /* ReadDsDosRomDiskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D553036E5CA0065D9D6 /* ReadDsDosRomDiskViewController.swift */; };
+		FD241D5D3036E7370065D9D6 /* DsDosTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D5C3036E7370065D9D6 /* DsDosTableViewCell.swift */; };
+		FD241D623036E7810065D9D6 /* DsDosFileData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D603036E7810065D9D6 /* DsDosFileData.swift */; };
+		FD241D633036E7810065D9D6 /* DsDosRomData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D613036E7810065D9D6 /* DsDosRomData.swift */; };
+		FD241D643036E7810065D9D6 /* DsDosBootData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D5F3036E7810065D9D6 /* DsDosBootData.swift */; };
+		FD241D673036E7DF0065D9D6 /* DsDosHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D663036E7DF0065D9D6 /* DsDosHelper.swift */; };
 		FD3BD13F2BD2979C00B20F69 /* M128A$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD13E2BD2979C00B20F69 /* M128A$ */; };
 		FD3BD1452BD2982200B20F69 /* DUMPED$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD1442BD2982200B20F69 /* DUMPED$ */; };
 		FD41A9F02FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */; };
@@ -54,6 +64,16 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		FD241D513036E5CA0065D9D6 /* ReadDsDosRomDiskTabViewItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadDsDosRomDiskTabViewItem.swift; sourceTree = "<group>"; };
+		FD241D523036E5CA0065D9D6 /* ReadDsDosRomDiskScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadDsDosRomDiskScrollView.swift; sourceTree = "<group>"; };
+		FD241D533036E5CA0065D9D6 /* ReadDsDosRomDiskTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadDsDosRomDiskTableView.swift; sourceTree = "<group>"; };
+		FD241D543036E5CA0065D9D6 /* ReadDsDosRomDiskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadDsDosRomDiskView.swift; sourceTree = "<group>"; };
+		FD241D553036E5CA0065D9D6 /* ReadDsDosRomDiskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadDsDosRomDiskViewController.swift; sourceTree = "<group>"; };
+		FD241D5C3036E7370065D9D6 /* DsDosTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosTableViewCell.swift; sourceTree = "<group>"; };
+		FD241D5F3036E7810065D9D6 /* DsDosBootData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosBootData.swift; sourceTree = "<group>"; };
+		FD241D603036E7810065D9D6 /* DsDosFileData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosFileData.swift; sourceTree = "<group>"; };
+		FD241D613036E7810065D9D6 /* DsDosRomData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosRomData.swift; sourceTree = "<group>"; };
+		FD241D663036E7DF0065D9D6 /* DsDosHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosHelper.swift; sourceTree = "<group>"; };
 		FD3BD13E2BD2979C00B20F69 /* M128A$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = M128A$; sourceTree = "<group>"; };
 		FD3BD1442BD2982200B20F69 /* DUMPED$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = DUMPED$; sourceTree = "<group>"; };
 		FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadOrDosRomDiskViewController.swift; sourceTree = "<group>"; };
@@ -113,6 +133,44 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		FD241D503036E5AF0065D9D6 /* ReadDsDosRomDiskTabViewItem */ = {
+			isa = PBXGroup;
+			children = (
+				FD241D513036E5CA0065D9D6 /* ReadDsDosRomDiskTabViewItem.swift */,
+				FD241D523036E5CA0065D9D6 /* ReadDsDosRomDiskScrollView.swift */,
+				FD241D533036E5CA0065D9D6 /* ReadDsDosRomDiskTableView.swift */,
+				FD241D543036E5CA0065D9D6 /* ReadDsDosRomDiskView.swift */,
+				FD241D553036E5CA0065D9D6 /* ReadDsDosRomDiskViewController.swift */,
+			);
+			path = ReadDsDosRomDiskTabViewItem;
+			sourceTree = "<group>";
+		};
+		FD241D5B3036E7240065D9D6 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				FD241D5C3036E7370065D9D6 /* DsDosTableViewCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		FD241D5E3036E76E0065D9D6 /* DsDOS */ = {
+			isa = PBXGroup;
+			children = (
+				FD241D5F3036E7810065D9D6 /* DsDosBootData.swift */,
+				FD241D603036E7810065D9D6 /* DsDosFileData.swift */,
+				FD241D613036E7810065D9D6 /* DsDosRomData.swift */,
+			);
+			path = DsDOS;
+			sourceTree = "<group>";
+		};
+		FD241D653036E7C80065D9D6 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				FD241D663036E7DF0065D9D6 /* DsDosHelper.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
 		FD41A9EE2FFF826C00782D8E /* ReadOrDosRomDiskTabViewItem */ = {
 			isa = PBXGroup;
 			children = (
@@ -133,6 +191,7 @@
 		FD599D6F2E7D9E7100F1F572 /* TabViewItems */ = {
 			isa = PBXGroup;
 			children = (
+				FD241D503036E5AF0065D9D6 /* ReadDsDosRomDiskTabViewItem */,
 				FD41A9EE2FFF826C00782D8E /* ReadOrDosRomDiskTabViewItem */,
 				FD599D702E7D9E9300F1F572 /* CreateOrDosRomDiskTabViewItem */,
 			);
@@ -154,6 +213,7 @@
 		FD599D792E7EC65700F1F572 /* ModelData */ = {
 			isa = PBXGroup;
 			children = (
+				FD241D5E3036E76E0065D9D6 /* DsDOS */,
 				FD599D842E7F43B600F1F572 /* OrDosData.swift */,
 				FD599D7E2E7EE14800F1F572 /* RomChipType.swift */,
 				FD599D7A2E7EC66100F1F572 /* AppData.swift */,
@@ -216,6 +276,7 @@
 		FDFBC3EE2B61687400F1B53B /* CreateRamDisk */ = {
 			isa = PBXGroup;
 			children = (
+				FD241D653036E7C80065D9D6 /* Helpers */,
 				FD599D792E7EC65700F1F572 /* ModelData */,
 				FD599D6A2E7D97A100F1F572 /* Storage */,
 				FDFBC4292B61800C00F1B53B /* Files */,
@@ -233,6 +294,7 @@
 		FDFBC3FC2B61687C00F1B53B /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				FD241D5B3036E7240065D9D6 /* Cells */,
 				FD599D6F2E7D9E7100F1F572 /* TabViewItems */,
 				FD599D6D2E7D9C3B00F1F572 /* TabsView.swift */,
 				FD599D682E7D958100F1F572 /* RootView.swift */,
@@ -375,6 +437,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FD599D852E7F43C400F1F572 /* OrDosData.swift in Sources */,
+				FD241D5D3036E7370065D9D6 /* DsDosTableViewCell.swift in Sources */,
 				FD599D742E7DA06000F1F572 /* CreateOrDosRomDiskViewController.swift in Sources */,
 				FD599D782E7E06C300F1F572 /* CreateOrDosRomDiskTableStatusView.swift in Sources */,
 				FD599D7F2E7EE15200F1F572 /* RomChipType.swift in Sources */,
@@ -388,6 +451,15 @@
 				FD599D692E7D958600F1F572 /* RootView.swift in Sources */,
 				FD599D7D2E7EDC8A00F1F572 /* CreateOrDosRomDiskTableViewCell.swift in Sources */,
 				FD599D6E2E7D9C4400F1F572 /* TabsView.swift in Sources */,
+				FD241D563036E5CA0065D9D6 /* ReadDsDosRomDiskTableView.swift in Sources */,
+				FD241D573036E5CA0065D9D6 /* ReadDsDosRomDiskView.swift in Sources */,
+				FD241D583036E5CA0065D9D6 /* ReadDsDosRomDiskScrollView.swift in Sources */,
+				FD241D623036E7810065D9D6 /* DsDosFileData.swift in Sources */,
+				FD241D633036E7810065D9D6 /* DsDosRomData.swift in Sources */,
+				FD241D673036E7DF0065D9D6 /* DsDosHelper.swift in Sources */,
+				FD241D643036E7810065D9D6 /* DsDosBootData.swift in Sources */,
+				FD241D593036E5CA0065D9D6 /* ReadDsDosRomDiskTabViewItem.swift in Sources */,
+				FD241D5A3036E5CA0065D9D6 /* ReadDsDosRomDiskViewController.swift in Sources */,
 				FD599D7B2E7EC66800F1F572 /* AppData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

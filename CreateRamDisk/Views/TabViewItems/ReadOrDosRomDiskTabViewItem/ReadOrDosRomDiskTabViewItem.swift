@@ -18,6 +18,6 @@ class ReadOrDosRomDiskTabViewItem: NSTabViewItem {
     
     func initView() {
         self.viewController = readOrDosRomDiskViewController
-        label = "Разобрать ROM диск"
+        label = "Разобрать OrDos диск"
     }
 }
