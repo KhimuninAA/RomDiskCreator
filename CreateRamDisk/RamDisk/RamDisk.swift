@@ -14,10 +14,21 @@ class RamDisk {
         if let ordosNameUrl = Bundle.main.url(forResource: ordos, withExtension: ""), let ordosNameData = try? Data(contentsOf: ordosNameUrl) {
             data.append(ordosNameData)
         }
+        //DsDos vars
+        var biosAddr: uint16? = nil
+        let biosDeltaAddr: UInt16 = 0x0014
         //Add files
         for app in apps {
             if  let fileData = try? Data(contentsOf: app.path) {
                 let start = data.count
+                if app.isBios {
+                    biosAddr = UInt16(start)
+                }
+                if let biosAddr = biosAddr, app.isStart == true {
+                    let addr = UInt16(start)
+                    data[Int(biosAddr + biosDeltaAddr + 0)] = UInt8(addr & 0x00FF)
+                    data[Int(biosAddr + biosDeltaAddr + 1)] = UInt8((addr & 0xFF00)>>8)
+                }
                 let fileLen = fileData.count - 0x10
                 let ost = fileLen % 16
                 if ost != 0 {
@@ -33,9 +44,17 @@ class RamDisk {
             data.append(0xFF)
         }
         //Out
-        if let downloadsDirectory = FileManager.default.urls(for: .downloadsDirectory, in: .userDomainMask).first {
-            let outUrl = downloadsDirectory.appending(path: "RamDisk.BIN")
-            try? data.write(to: outUrl)
+        let path = Storage.readCreateFolderPath()
+        let outUrl = path.appending(path: "RamDisk.BIN")
+        
+        do {
+            if outUrl.isFileURL {
+                if outUrl.startAccessingSecurityScopedResource() {
+                    try FileManager.default.removeItem(at: outUrl)
+                }
+            }
+            try data.write(to: outUrl)
+        } catch {
         }
     }
     
@@ -105,10 +124,6 @@ class RamDisk {
             let dAddr = createFile(data: data, downloadsDir: downloadsDir, start: start)
             start += dAddr
         }
-//        for w in 0...5{
-//            let dAddr = createFile(data: data, downloadsDir: downloadsDir, start: start)
-//            start += dAddr
-//        }
     }
     
     static func test() {

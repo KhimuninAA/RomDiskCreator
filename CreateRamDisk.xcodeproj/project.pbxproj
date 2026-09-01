@@ -17,6 +17,7 @@
 		FD241D633036E7810065D9D6 /* DsDosRomData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D613036E7810065D9D6 /* DsDosRomData.swift */; };
 		FD241D643036E7810065D9D6 /* DsDosBootData.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D5F3036E7810065D9D6 /* DsDosBootData.swift */; };
 		FD241D673036E7DF0065D9D6 /* DsDosHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD241D663036E7DF0065D9D6 /* DsDosHelper.swift */; };
+		FD241D6B30386DDE0065D9D6 /* DsDos_EXT_V3.96 in Resources */ = {isa = PBXBuildFile; fileRef = FD241D6A30386DDE0065D9D6 /* DsDos_EXT_V3.96 */; };
 		FD3BD13F2BD2979C00B20F69 /* M128A$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD13E2BD2979C00B20F69 /* M128A$ */; };
 		FD3BD1452BD2982200B20F69 /* DUMPED$ in Resources */ = {isa = PBXBuildFile; fileRef = FD3BD1442BD2982200B20F69 /* DUMPED$ */; };
 		FD41A9F02FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */; };
@@ -74,6 +75,7 @@
 		FD241D603036E7810065D9D6 /* DsDosFileData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosFileData.swift; sourceTree = "<group>"; };
 		FD241D613036E7810065D9D6 /* DsDosRomData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosRomData.swift; sourceTree = "<group>"; };
 		FD241D663036E7DF0065D9D6 /* DsDosHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DsDosHelper.swift; sourceTree = "<group>"; };
+		FD241D6A30386DDE0065D9D6 /* DsDos_EXT_V3.96 */ = {isa = PBXFileReference; lastKnownFileType = file; path = DsDos_EXT_V3.96; sourceTree = "<group>"; };
 		FD3BD13E2BD2979C00B20F69 /* M128A$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = M128A$; sourceTree = "<group>"; };
 		FD3BD1442BD2982200B20F69 /* DUMPED$ */ = {isa = PBXFileReference; lastKnownFileType = file; path = DUMPED$; sourceTree = "<group>"; };
 		FD41A9EF2FFF82A100782D8E /* ReadOrDosRomDiskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadOrDosRomDiskViewController.swift; sourceTree = "<group>"; };
@@ -228,6 +230,7 @@
 				FD599D802E7F436800F1F572 /* ORDOS403 */,
 				FD599D812E7F436800F1F572 /* ordos416 */,
 				FDFBC45D2B63071400F1B53B /* ordos24 */,
+				FD241D6A30386DDE0065D9D6 /* DsDos_EXT_V3.96 */,
 			);
 			path = OrDos;
 			sourceTree = "<group>";
@@ -416,6 +419,7 @@
 				FDFBC45E2B63071400F1B53B /* ordos24 in Resources */,
 				FD3BD1452BD2982200B20F69 /* DUMPED$ in Resources */,
 				FDFBC4542B62E48600F1B53B /* romdisk1.BIN in Resources */,
+				FD241D6B30386DDE0065D9D6 /* DsDos_EXT_V3.96 in Resources */,
 				FDFBC41B2B617AC700F1B53B /* M256_2$ in Resources */,
 				FDFBC3F22B61687500F1B53B /* Assets.xcassets in Resources */,
 				FDFBC42B2B61801B00F1B53B /* ARCNOID$ in Resources */,
@@ -605,6 +609,18 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainNibFile = MainMenu;
@@ -631,6 +647,18 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainNibFile = MainMenu;

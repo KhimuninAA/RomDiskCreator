@@ -64,7 +64,7 @@ class ReadDsDosRomDiskTableView: NSTableView {
         buildMenu()
         
         headerView = NSTableHeaderView(frame: NSRect.zero) // Show header
-        usesAlternatingRowBackgroundColors = true
+        usesAlternatingRowBackgroundColors = true // Подсветка четных трок
         
         columnName.width = 300
         addTableColumn(columnName)

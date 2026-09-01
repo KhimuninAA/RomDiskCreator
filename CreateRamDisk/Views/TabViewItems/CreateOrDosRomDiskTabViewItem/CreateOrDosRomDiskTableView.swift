@@ -9,6 +9,7 @@ import AppKit
 
 class CreateOrDosRomDiskTableView: NSScrollView {
     var onAddFiles: (( _ : [URL]) -> Void)?
+    var onChangeSrart: ((_: Int) -> Void)?
     
     private var createOrDosRomDiskSubTableView: CreateOrDosRomDiskSubTableView = CreateOrDosRomDiskSubTableView(frame: .zero)
     override init(frame frameRect: NSRect) {
@@ -26,7 +27,9 @@ class CreateOrDosRomDiskTableView: NSScrollView {
         wantsLayer = true
         self.documentView = createOrDosRomDiskSubTableView
         self.hasVerticalScroller = true
-        
+        createOrDosRomDiskSubTableView.onChangeSrart = { [weak self] (row) in
+            self?.onChangeSrart?(row)
+        }
     }
     
     func reloadData() {
@@ -47,7 +50,6 @@ class CreateOrDosRomDiskTableView: NSScrollView {
     
     override func resizeSubviews(withOldSize oldSize: NSSize) {
         super.resizeSubviews(withOldSize: oldSize)
-        createOrDosRomDiskSubTableView.updateWidthCollumns()
     }
 
     override func draggingEntered(_ sender: NSDraggingInfo) -> NSDragOperation {
@@ -68,11 +70,17 @@ class CreateOrDosRomDiskTableView: NSScrollView {
         
         return true
     }
+    
+    func update(type: OSType) {
+        createOrDosRomDiskSubTableView.createTableColumns(osType: type)
+    }
 }
 
 class CreateOrDosRomDiskSubTableView: NSTableView {
-    private var column1: NSTableColumn!
-    private var column2: NSTableColumn!
+    fileprivate let columnIdentifierStart: String = "ColumnIdentifierStart"
+    
+    var onChangeSrart: ((_: Int) -> Void)?
+    
     var dragDropType = NSPasteboard.PasteboardType(rawValue: "private.table-row")
     
     override init(frame frameRect: NSRect) {
@@ -88,28 +96,18 @@ class CreateOrDosRomDiskSubTableView: NSTableView {
     private func initView(){
         wantsLayer = true
         
+        target = self
+        action = #selector(rowClicked)
+        
         //draggingDestinationFeedbackStyle = .regular
         //registerForDraggedTypes([.string])
         registerForDraggedTypes([dragDropType]) //dragDropType
         
         //layer?.backgroundColor = NSColor.gray.cgColor
         headerView = NSTableHeaderView(frame: NSRect.zero) // Show header
-        usesAlternatingRowBackgroundColors = true
+        //usesAlternatingRowBackgroundColors = true // Подсветка четных трок
         
-        let column1 = NSTableColumn(identifier: NSUserInterfaceItemIdentifier("Column1Identifier"))
-        //column1.title = "name"
-        column1.headerCell.title = "Имя"
-        column1.headerCell.font = NSFont.systemFont(ofSize: 20)
-        column1.width = 300
-        addTableColumn(column1)
         
-        let column2 = NSTableColumn(identifier: NSUserInterfaceItemIdentifier("Column2Identifier"))
-        //column2.title = "size"
-        column2.headerCell.title = "Размер"
-        column2.headerCell.font = NSFont.systemFont(ofSize: 20)
-        addTableColumn(column2)
-        
-
         
         if var headerViewFrame = headerView?.frame {
             headerViewFrame.size.height = 24
@@ -117,17 +115,44 @@ class CreateOrDosRomDiskSubTableView: NSTableView {
         }
     }
     
-    func updateWidthCollumns() {
-//        let selfSize = self.bounds.size
-//        
-//        if tableColumns.count == 2 {
-//            let sizeCollumnWidth = 0.25 * selfSize.width
-//            //let nameCollumnWidth = selfSize.width - sizeCollumnWidth
-//            
-//            //tableColumns[0].width = nameCollumnWidth
-//            tableColumns[1].width = sizeCollumnWidth
-//            
-//        }
+    @objc func rowClicked() {
+        if clickedRow >= 0 {
+            if tableColumns[clickedColumn].identifier.rawValue == columnIdentifierStart {
+                let row = clickedRow
+                onChangeSrart?(row)
+            }
+        }
+    }
+    
+    func createTableColumns(osType: OSType) {
+        while let column = tableColumns.last {
+            self.removeTableColumn(column)
+        }
+        switch osType {
+        case .OrDos:
+            let column1 = createTableColumn(title: "Имя", identifier: "Column1Identifier", width: 300)
+            addTableColumn(column1)
+            let column2 = createTableColumn(title: "Размер", identifier: "Column2Identifier", width: nil)
+            addTableColumn(column2)
+        case .DsDos:
+            let column0 = createTableColumn(title: "Start", identifier: columnIdentifierStart, width: 48)
+            addTableColumn(column0)
+            let column1 = createTableColumn(title: "Имя", identifier: "Column1Identifier", width: 300)
+            addTableColumn(column1)
+            let column2 = createTableColumn(title: "Размер", identifier: "Column2Identifier", width: nil)
+            addTableColumn(column2)
+        }
+        reloadData()
+    }
+    
+    private func createTableColumn(title: String, identifier: String, width: CGFloat?) -> NSTableColumn {
+        let column = NSTableColumn(identifier: NSUserInterfaceItemIdentifier(identifier))
+        column.headerCell.title = title
+        column.headerCell.font = NSFont.systemFont(ofSize: NSFont.systemFontSize) //20
+        if let width = width {
+            column.width = width
+        }
+        return column
     }
 
 }

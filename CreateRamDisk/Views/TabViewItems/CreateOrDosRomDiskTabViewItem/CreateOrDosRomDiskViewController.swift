@@ -29,6 +29,7 @@ class CreateOrDosRomDiskView: NSView {
     
     private var ordosComboBox: NSComboBox = NSComboBox(frame: .zero)
     private var sizeComboBox: NSComboBox = NSComboBox(frame: .zero)
+    private var buttonPath: NSButton = NSButton(frame: .zero)
     private var buttonRun: NSButton = NSButton(frame: .zero)
     
     private var apps: [AppData] = [AppData]()
@@ -68,6 +69,18 @@ class CreateOrDosRomDiskView: NSView {
             }
             self?.updateSizeData()
         }
+        tableView.onChangeSrart = { [weak self] (row) in
+            if let self = self {
+                for i in 0..<(self.apps.count) {
+                    if i == row {
+                        self.apps[i].isStart = !self.apps[i].isStart
+                    } else {
+                        self.apps[i].isStart = false
+                    }
+                }
+                self.tableView.reloadData()
+            }
+        }
         
         statusView.onDeleteItem = { [weak self] in
             if let selectedRow = self?.selectedRow , selectedRow >= 0 {
@@ -92,7 +105,7 @@ class CreateOrDosRomDiskView: NSView {
         ordosComboBox.isEditable = false
         ordosComboBox.tag = 0
         ordosComboBox.delegate = self
-        ordosComboBox.selectItem(at: 0)
+        ordosComboBox.selectItem(at: ordosTypeIndex)
         addSubview(ordosComboBox)
         
         sizeComboBox.addItems(withObjectValues: chipType.names())
@@ -102,6 +115,12 @@ class CreateOrDosRomDiskView: NSView {
         sizeComboBox.selectItem(at: 0)
         addSubview(sizeComboBox)
         
+        buttonPath.title = "Путь"
+        buttonPath.stringValue = "Путь"
+        buttonPath.target = self
+        buttonPath.action = #selector(buttonPathClicked(_:))
+        addSubview(buttonPath)
+        
         buttonRun.title = "Собрать"
         buttonRun.stringValue = "Собрать"
         buttonRun.target = self
@@ -109,6 +128,26 @@ class CreateOrDosRomDiskView: NSView {
         addSubview(buttonRun)
         
         updateDeleteButton()
+        updateTableByOsType()
+    }
+    
+    @objc func buttonPathClicked(_ sender: NSButton) {
+        let openPanel = NSOpenPanel()
+        openPanel.canChooseFiles = false
+        openPanel.canChooseDirectories = true
+        openPanel.allowsMultipleSelection = false
+        openPanel.prompt = "Select Folder"
+        openPanel.message = "Choose a directory for your project (Command + Shift + G)"
+
+        openPanel.directoryURL = Storage.readCreateFolderPath()
+        
+        openPanel.begin { response in
+            if response == .OK, let selectedURL = openPanel.url {
+                Storage.save(createFolderPath: selectedURL)
+                Storage.saveAccess(for: selectedURL)
+            } else {
+            }
+        }
     }
     
     @objc func buttonRunClicked(_ sender: NSButton) {
@@ -147,6 +186,10 @@ class CreateOrDosRomDiskView: NSView {
         let buttonRunFrame = CGRect(x: buttonRunX, y: ordosComboBoxY, width: buttonRunWidth, height: 24)
         buttonRun.frame = buttonRunFrame
 
+        let buttonPathWidth: CGFloat = 80
+        let buttonPathLeft = buttonRunFrame.minX - 8 - buttonPathWidth
+        let buttonPathFrame = CGRect(x: buttonPathLeft, y: ordosComboBoxY, width: buttonPathWidth, height: 24)
+        buttonPath.frame = buttonPathFrame
     }
     
     func updateSizeData() {
@@ -208,11 +251,29 @@ extension CreateOrDosRomDiskView: NSTableViewDataSource, NSTableViewDelegate {
         return apps.count
     }
     
+    func tableView(_ tableView: NSTableView, didAdd rowView: NSTableRowView, forRow row: Int) {
+        let color = NSColor.red
+        let startIndex = apps.getIsStartIndex()
+        let type = osList[ordosTypeIndex].type
+        
+        if row % 2 == 0 {
+            if (startIndex > 0 && startIndex <= row) || type == .OrDos {
+                rowView.backgroundColor = NSColor.lightGray.withAlphaComponent(0.1)
+            } else {
+                rowView.backgroundColor = color.withAlphaComponent(0.1)
+            }
+        } else {
+            if (startIndex > 0 && startIndex <= row) || type == .OrDos {
+                rowView.backgroundColor = .clear
+            } else {
+                rowView.backgroundColor = color.withAlphaComponent(0.04)
+            }
+        }
+    }
+    
     func tableView(_ tableView: NSTableView, viewFor tableColumn: NSTableColumn?, row: Int) -> NSView? {
         let cellView = CreateOrDosRomDiskTableViewCell()
-        
-        cellView.stringValue = apps.find(index: row, collumn: tableColumn?.title) ?? ""
-        
+        cellView.data = apps.find(index: row, collumn: tableColumn?.title)
         return cellView
     }
     
@@ -271,6 +332,11 @@ extension CreateOrDosRomDiskView: NSTableViewDataSource, NSTableViewDelegate {
 }
 
 extension CreateOrDosRomDiskView: NSComboBoxDelegate {
+    func updateTableByOsType() {
+        let type = osList[ordosTypeIndex].type
+        tableView.update(type: type)
+    }
+    
     func comboBoxSelectionDidChange(_ notification: Notification) {
         if let comboBox = notification.object as? NSComboBox {
             if comboBox == sizeComboBox {
@@ -279,6 +345,7 @@ extension CreateOrDosRomDiskView: NSComboBoxDelegate {
             } else if comboBox == ordosComboBox {
                 let index = comboBox.indexOfSelectedItem
                 ordosTypeIndex = index
+                updateTableByOsType()
             }
             updateSizeData()
         }

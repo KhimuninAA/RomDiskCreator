@@ -6,12 +6,15 @@
 //
 
 import Foundation
+import AppKit
 
 struct AppData{
     let path: URL
     let name: String
     let size: Int
     var header: [uint8]
+    let isBios: Bool
+    var isStart: Bool
 }
 
 extension AppData {
@@ -24,7 +27,13 @@ extension AppData {
                 name += String(unicodeScalar)
             }
             let size = fileData.count
-            return AppData(path: url, name: name, size: size, header: [0])
+            let isBios: Bool
+            if name.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() == "bios" {
+                isBios = true
+            } else {
+                isBios = false
+            }
+            return AppData(path: url, name: name, size: size, header: [0],isBios: isBios, isStart: false)
         }
         return nil
     }
@@ -35,22 +44,55 @@ extension Array where Element == AppData {
         return false
     }
     
-    func find(index: Int, collumn: String?) -> String? {
-        if index >= 0 , index < self.count {
-            let data = self[index]
-            if let collumn = collumn {
-                if collumn == "Имя" {
-                    return data.name
-                } else if collumn == "Размер" {
-                    return String(data.size)
-                } else {
-                    return "???"
-                }
-            } else {
-                return data.name
+    func getIsStartIndex() -> Int {
+        var ret: Int = -1
+        for app in self {
+            if app.isStart {
+                ret = self.firstIndex(where: { $0.path == app.path }) ?? -1
             }
         }
-        return nil
+        return ret
+    }
+    
+    func find(index: Int, collumn: String?) -> CreateOrDosRomDiskTableViewCellData? {
+        var value: String? = nil
+        var font: NSFont? = nil
+        var color: NSColor? = nil
+        var bgColor: NSColor? = nil
+        if index >= 0 , index < self.count {
+            let data = self[index]
+            //Value
+            if let collumn = collumn {
+                if collumn == "Имя" {
+                    value = data.name
+                    if data.isBios {
+                        color = NSColor.blue
+                    }
+                } else if collumn == "Размер" {
+                    value = String(data.size)
+                } else if collumn == "Start" {
+                    if data.isStart == true {
+                        value = "start ->"
+                        color = NSColor.red
+                        //let sysSyze = NSFont.systemFontSize
+                        //font = NSFont.systemFont(ofSize: 0.6 * sysSyze)
+                        font = NSFont.systemFont(ofSize: 13)
+                    } else {
+                        value = ""
+                    }
+                } else {
+                    value = "???"
+                }
+            } else {
+                value = data.name
+            }
+            //--
+//            if data.isBios {
+//                bgColor = NSColor.blue.withAlphaComponent(0.4)
+//            }
+        }
+        let cellData = CreateOrDosRomDiskTableViewCellData(value: value, font: font, color: color, bgColor: bgColor)
+        return cellData
     }
     
     mutating func move(from oldIndex: Int, to newIndex: Int) {

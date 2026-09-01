@@ -27,6 +27,7 @@ class AppDelegate: NSResponder, NSApplicationDelegate, NSWindowDelegate {
     }
     
     func applicationDidFinishLaunching(_ aNotification: Notification) {
+        _ = Storage.restoreAccess()
         let wFrame = Storage.readWindowFrame()
         if wFrame.width > 50 && wFrame.height > 50 {
             window.setFrame(wFrame, display: true)
